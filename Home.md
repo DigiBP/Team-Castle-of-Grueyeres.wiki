@@ -1,12 +1,9 @@
-**University of Applied Sciences and Arts Northwestern Switzerland**
-
-**School of Life Sciences and School of Business**
+![image](https://www.fhnw.ch/de/medien/logos/media/fhnw_e_10mm.jpg)
 <br><br>
 
+# **Project Work with the Use Case „Clinical Laboratories“**
 
-## **Project Work with the Use Case „Clinical Laboratories“**
-
-Master’s programme in Medical Informatics
+## **Master’s programme in Medical Informatics**
 <br><br>
 
 
