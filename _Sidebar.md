@@ -1,6 +1,6 @@
 **Wiki**
 
-" [Home](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki)
+* [Home](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki)
 
 **Documentation**
 
