@@ -11,6 +11,6 @@
 
 **Version from:**	November 26, 2020
 
-**Authors:**	Javier Pose, Kevin Schär, Philippe Schwank, Pascal Zimmerli
+**Authors:**	Javier Pose, Kevin Schär, Philippe Schwank, Timo Schöpflin, Pascal Zimmerli
 
 **Lecturer:**	Dr. Andreas Martin
