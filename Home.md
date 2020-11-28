@@ -13,4 +13,4 @@
 
 **Authors:**	Javier Pose, Kevin Schär, Philippe Schwank, Timo Schöpflin, Pascal Zimmerli
 
-**Lecturer:**	Dr. Andreas Martin
+**Lecturer:**	Dr. Andreas Martin, Dr. Laurenzi Emanuele, Devid Montecchiari, Charuta Pande, Maja Spahic
