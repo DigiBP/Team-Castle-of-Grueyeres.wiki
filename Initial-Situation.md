@@ -1,4 +1,4 @@
-In this section, the inital process for a general sample analysis is described. The process starts with the receipt of an order and ends with the shipping of the test report and final bill. It consists of three underlying sub processes that are illustrated in figure 1.
+In this section, the process for a general sample analysis in the initial state is described. The process starts with the receipt of an order and ends with the shipping of the test report and final bill. It consists of three underlying sub processes that are illustrated in figure 1.
 
 ![image](https://user-images.githubusercontent.com/73242875/101206283-35fd6200-366f-11eb-9ae7-e7d40427cbb9.png)
 
