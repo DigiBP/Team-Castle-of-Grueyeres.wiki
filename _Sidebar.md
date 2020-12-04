@@ -6,5 +6,5 @@
 
 * [Use Case](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki/Use-Case)
 * [Initial Situation](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki/Initial-Situation)
-* [Digitalisation](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki/Digitalisation)
+* [Digitalization](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki/Digitalization)
 * [Manual](https://github.com/DigiBP/Team-Castle-of-Grueyeres/wiki/Manual)
