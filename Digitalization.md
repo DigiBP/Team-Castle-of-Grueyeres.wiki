@@ -1,3 +1,5 @@
+## Digitalized Tasks
+
 Most tasks in the initial process of the Analysis Processing are completed manually, which holds one of the greatest potentials for efficiency improving. This digitalization project, intents to remove unnecessary manual task that could be automatized by an workflow engine like Camunda. Furthermore, the current process produced unnecessary redundancy through storing most information paper-based and within the LIMS. Therefore, the presented process is intended to eliminate any paper and convert the LIMS into the single source of truth for the order processing and archiving. This produces the additional benefit of reduced spends for paper. The new process also introduces weak AI in order to relieve the physician’s workload for test result reviewing. The AI implementation is described in a dedicated section. The outlined pain points addressed by the new digitized process are summarized in the subsequent listing.
 
 - Many manual tasks
@@ -13,11 +15,25 @@ In the following table the manual tasks addressed by the new process are listed 
 |Check if Digi Lab Pro can perform test|Only authorized clients can be selected|
 |Contact client for missing information|Only test types can be selected that Digi Lab Pro perform|
 |Contact client for cancellation|The remaining manual checks (“is sample damaged?” and “is temperature not ok?”) can be marked in the LIMS. When one of both boxes is marked, the **client will automatically receive a cancellation e-mail** with the corresponded reason for the cancelation. **Decision tables** in the background handle the submitted information from the lab assistant about the sample.|
-|||
-|||
-|||
-|||
+|Entering order information into LIMS|Because the **information** is already received online and stored in the **directly in the LIMS**, these tasks are no more required.|
+|Storing paper-based orders|Because the **information** is already received online and stored in the **directly in the LIMS**, these tasks are no more required.|
+|Fill out Test Report form|The lab assistant **has only to introduce the test results into LIMS**. All previous information is already pre-fillet out.|
+|Sending Test Report form to physician|The lab assistant can **directly submit the Test Report to the LIMS**. The physician will see the Test Report in the task list.|
+|Sending Test Report back to lab assistant|The Physician can submit his **approving directly to the LIMS**. The lab assistant will see the reviewed Test Report in the task list.|
+|Contact lab assistant for repeating test|If a Test Report is rejected, the **order status will return to “in analysis”**, so the lab assistant recognize that the test has to be repeated.|
+|Scan and Upload Test Report |No more required, because all information is **already in the LIMS**.|
+|Billing Process|When the order is marked as done, the Test Report and Billing Information is **sent automatically to client via e-mail**.|
+|Calculating Price|Is handled by **Decision tables** in the background.|
 
+A further benefit from the new digitalized process is that the customer is kept informed through a link where he can follow the status of the order.
+After implementing the new process, only the following manual tasks remain:
 
+- Check sample received
+- Store and withdraw sample
+- Perform test
+- Introduce Test results into LIMS
+- Approve and Submit Test Report
+
+## Description of used Machine Learning algorithm
 
 
