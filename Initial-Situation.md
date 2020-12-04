@@ -37,7 +37,7 @@ _Figure 3: Overview of Analysis sample process._
 
 After the analysis is done, the correspond invoice and the final Test Report for the client can be prepared. This is done by the Backoffice. The report consists of a copied version of the Test Report. The invoice is prepared manually. The correspond price of the result depends on predefined tariffs, which are defined for each test type. Finally, the two documents (report and bill) are sent to the customer by mail. Afterwards, the order can be marked as “invoiced“ in the LIMS. The sub process and main process ends with this final task.
 
-The fulfilment process is illustrated in figure 4.
+The fulfillment process is illustrated in figure 4.
 
 ![image](https://user-images.githubusercontent.com/73242875/101207366-d2743400-3670-11eb-9bf3-1007b3b2349f.png)
 
