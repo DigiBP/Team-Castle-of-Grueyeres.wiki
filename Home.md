@@ -3,7 +3,7 @@
 
 # **Project Work with the Use Case „Clinical Laboratories“**
 
-## **Master’s programme in Medical Informatics**
+## **Master’s programme in Medical Informatics & Business Information Systems**
 <br><br>
 
 
