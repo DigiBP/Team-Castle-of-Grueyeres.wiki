@@ -15,8 +15,8 @@ In the following table the manual tasks addressed by the new process are listed 
 |Check if Digi Lab Pro can perform test|Only authorized clients can be selected|
 |Contact client for missing information|Only test types can be selected that Digi Lab Pro perform|
 |Contact client for cancellation|The remaining manual checks (“is sample damaged?” and “is temperature not ok?”) can <br> be marked in the LIMS. When one of both boxes is marked, the **client will automatically <br> receive a cancellation e-mail** with the corresponded reason for the cancelation. <br> **Decision tables** in the background handle the submitted information from the lab assistant <br> about the sample.|
-|Entering order information into LIMS|Because the **information** is already received online and stored in the **directly in the LIMS**, <br> these tasks are no more required.|
-|Storing paper-based orders|Because the **information** is already received online and stored in the **directly in the LIMS**, <br> these tasks are no more required.|
+|Entering order information into LIMS|Because the **information** is already received online and stored in the **directly in the LIMS**, these tasks are no more required.|
+|Storing paper-based orders|Because the **information** is already received online and stored in the **directly in the LIMS**, these tasks are no more required.|
 |Fill out Test Report form|The lab assistant **has only to introduce the test results into LIMS**. All previous <br> information is already pre-fillet out.|
 |Sending Test Report form to physician|The lab assistant can **directly submit the Test Report to the LIMS**. The physician will see <br> the Test Report in the task list.|
 |Sending Test Report back to lab assistant|The Physician can submit his **approving directly to the LIMS**. The lab assistant will see <br> the reviewed Test Report in the task list.|
