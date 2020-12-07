@@ -20,9 +20,9 @@ In the following table the manual tasks addressed by the new process are listed 
 |Fill out Test Report form|The lab assistant **has only to introduce the test results into LIMS**. All previous <br> information is already pre-fillet out.|
 |Sending Test Report form to physician|The lab assistant can **directly submit the Test Report to the LIMS**. The physician will see <br> the Test Report in the task list.|
 |Sending Test Report back to lab assistant|The Physician can submit his **approving directly to the LIMS**. The lab assistant will see <br> the reviewed Test Report in the task list.|
-|Contact lab assistant for repeating test|If a Test Report is rejected, the **order status will return to “in analysis”**, so the lab <br> assistant recognize that the test has to be repeated.|
+|Contact lab assistant for repeating test|If a Test Report is rejected, the **order status will return to “in analysis”**, so the lab assistant recognize that the test has to be repeated.|
 |Scan and Upload Test Report |No more required, because all information is **already in the LIMS**.|
-|Billing Process|When the order is marked as done, the Test Report and Billing Information is **sent <br> automatically to client via e-mail**.|
+|Billing Process|When the order is marked as done, the Test Report and Billing Information is **sent automatically to client via e-mail**.|
 |Calculating Price|Is handled by **Decision tables** in the background.|
 
 A further benefit from the new digitalized process is that the customer is kept informed through a link where he can follow the status of the order.
