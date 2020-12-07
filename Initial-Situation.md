@@ -1,6 +1,6 @@
 In this section, the process for a general sample analysis in the initial state is described. The process starts with the receipt of an order and ends with the shipping of the test report and final bill. It consists of three underlying sub processes that are illustrated in figure 1.
 
-![image](https://user-images.githubusercontent.com/73242875/101206283-35fd6200-366f-11eb-9ae7-e7d40427cbb9.png)
+![main process_AS-IS](https://user-images.githubusercontent.com/73242875/101403576-b9b88800-38d5-11eb-8f74-29d312d5825e.png)
 
 _Figure 1: Overview of the main process Analysis Processing process._
 
@@ -19,7 +19,8 @@ Finally, the completed form is stored in a physical folder, the sample is assign
 
 The order entry process is depicted in figure 2.
 
-![image](https://user-images.githubusercontent.com/73242875/101206873-10248d00-3670-11eb-9d0b-79eb5d676163.png)
+![order_sample Entry_AS-IS](https://user-images.githubusercontent.com/73242875/101403689-dfde2800-38d5-11eb-8d1d-154be48801d8.png)
+
 
 _Figure 2: Overview of the order entry process._
 
@@ -29,7 +30,7 @@ The lab technician consults the LIMS for identify the next sample to process. Ac
 
 An overview of the sample analysis process is provided in figure 3.
 
-![image](https://user-images.githubusercontent.com/73242875/101207220-9b9e1e00-3670-11eb-9534-f0bae56f83d9.png)
+![analyse_sample_AS-IS](https://user-images.githubusercontent.com/73242875/101403877-2469c380-38d6-11eb-8b9b-d130f52ce02e.png)
 
 _Figure 3: Overview of Analysis sample process._
 
@@ -39,7 +40,7 @@ After the analysis is done, the correspond invoice and the final Test Report for
 
 The fulfillment process is illustrated in figure 4.
 
-![image](https://user-images.githubusercontent.com/73242875/101207366-d2743400-3670-11eb-9bf3-1007b3b2349f.png)
+![fullfilment_AS-ISbpmn](https://user-images.githubusercontent.com/73242875/101403979-482d0980-38d6-11eb-8028-7ca61034ceda.png)
 
 _Figure 4: Overview of billing process._
 
