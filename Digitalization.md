@@ -34,6 +34,17 @@ After implementing the new process, only the following manual tasks remain:
 - Introduce Test results into LIMS
 - Approve and Submit Test Report
 
-## Description of used Machine Learning algorithm
+## Description of used recommendation algorithm
+In order to reduce the workload of the physician DigiLab comes with a recommendation engine.
+This engine provides potential recommendation for the customer, based on previous analyses and recommendation.
+Therefore it also continuously learns, as you conduct more analyses.
+
+The algorithm it self is pretty simple:
+1. Identify and remove outliers based on the [Chauvenet's criterion](https://en.wikipedia.org/wiki/Chauvenet%27s_criterion)
+2. It identifies the nearest value from the past to the current value
+3. The recommendation of the past value and the count of all data points for this recommendation are returned
+
+The count of past data points for one recommendation is used to assess if there is still a review of a physician required.
+This assessment can be fine tuned in the decision table "verify_analysis.dmn".
 
 
