@@ -15,7 +15,7 @@ When all relevant information is available, the lab assistant performs the subse
 - Is the temperature indicator ok?
 
 Whenever one of these checks fails, the sample is disposed, and the client will be contacted about the cancellation of the order. If all checks pass, the order entry process can be processed further.
-Finally, the completed form is stored in a physical folder, the sample is assigned and stored at the correspond lab, and the information on the form is tipped into the LIMS.
+Finally, the completed form is stored in a physical folder, the sample is assigned and stored at the corresponding lab, and the information on the form is tipped into the LIMS.
 
 The order entry process is depicted in figure 2.
 
