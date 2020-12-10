@@ -21,21 +21,20 @@ In the following table the manual tasks addressed by the new process are listed 
 |Sending test report form to physician|The lab assistant can **directly submit the test report to the LIMS**. The physician will see <br> the test report in the task list.|
 |Sending test report back to lab assistant|The physician can submit his **approving directly to the LIMS**. The lab assistant will see <br> the reviewed test report in the task list.|
 |Contact lab assistant for repeating test|If a test report is rejected, the **order status will return to “in analysis”**, so the lab assistant recognize that the test has to be repeated.|
-|Scan and upload test report |No more required, because all information is **already in the LIMS**.|
-|Billing Process|When the order is marked as done, the test report and billing information is **sent automatically to client via e-mail**.|
+|Scan and upload test report |No longer required, because all information is **already in the LIMS**.|
+|Billing Process|When the order is marked as done, the test report and billing information is **sent automatically to the client via e-mail**.|
 |Calculating price|Is handled by **Decision tables** in the background.|
 
-A further benefit from the new digitalized process is that the customer is kept informed through a link where he can follow the status of the order.
+A further benefit of the newly digitalized process is that the customer is kept informed through a link where he can follow the status of the order.
 After implementing the new process, only the following manual tasks remain:
 
 - Check sample received
 - Store and withdraw sample
 - Perform test
-- Introduce test results into LIMS
-- Approve and submit test report
+- Approve test report
 
-## Description of used recommendation algorithm
-In order to reduce the workload of the physician Digi Lab Pro comes with a recommendation engine.
+## Description of the recommendation engine
+In order to reduce the workload of the physician, Digi Lab Pro comes with a recommendation engine.
 This engine provides potential recommendation for the customer, based on previous analyses and recommendations.
 Therefore, it also continuously learns as you conduct more analyses.
 
