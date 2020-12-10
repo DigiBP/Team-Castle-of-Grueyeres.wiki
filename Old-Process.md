@@ -2,7 +2,7 @@ In this section, the old process for the analysis processing is described. The p
 
 ![main process_AS-IS](https://user-images.githubusercontent.com/73242875/101403576-b9b88800-38d5-11eb-8f74-29d312d5825e.png)
 
-_Figure 1: Overview of the main process Analysis Processing process._
+_Figure 1: Overview of the main process with its three sub-processes._
 
 ## Order Entry
 
