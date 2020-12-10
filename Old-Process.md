@@ -32,7 +32,7 @@ An overview of the sample analysis process is provided in figure 3.
 
 ![analyse_sample_AS-IS](https://user-images.githubusercontent.com/73242875/101403877-2469c380-38d6-11eb-8b9b-d130f52ce02e.png)
 
-_Figure 3: Overview of Analysis sample process._
+_Figure 3: Overview of the analysis sample process._
 
 ## Billing
 
@@ -42,5 +42,5 @@ The fulfillment process is illustrated in figure 4.
 
 ![fullfilment_AS-ISbpmn](https://user-images.githubusercontent.com/73242875/101403979-482d0980-38d6-11eb-8028-7ca61034ceda.png)
 
-_Figure 4: Overview of billing process._
+_Figure 4: Overview of the billing process._
 
