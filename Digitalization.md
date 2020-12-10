@@ -11,7 +11,7 @@ In the following table the manual tasks addressed by the new process are listed 
 |Manual Tasks|Solution Approach|
 |---|---|
 |Check if information is complete|No more required because of a new online form.|
-|Check if client is authorized for sample submission|when form is not complete, the order cannot be submitted.|
+|Check if client is authorized for sample submission|When form is not complete, the order cannot be submitted.|
 |Check if Digi Lab Pro can perform test|Only authorized clients can be selected.|
 |Contact client for missing information|Only test types can be selected that Digi Lab Pro perform.|
 |Contact client for cancellation|The remaining manual checks (“is sample damaged?” and “is temperature not ok?”) can <br> be marked in the LIMS. When one of both boxes is marked, the **client will automatically <br> receive a cancellation e-mail** with the corresponded reason for the cancellation. <br> **Decision tables** in the background handle the submitted information from the lab assistant about the sample.|
