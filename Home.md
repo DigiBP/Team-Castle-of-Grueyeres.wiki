@@ -9,7 +9,7 @@
 
 **Course Module:**	Digitalization in Business Processes
 
-**Version from:**	November 26, 2020
+**Version from:**	December 17, 2020
 
 **Authors:**	Javier Pose, Kevin Schär, Philippe Schwank, Timo Schöpflin, Pascal Zimmerli
 
