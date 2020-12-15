@@ -25,7 +25,7 @@ In the following table the manual tasks addressed by the new process are listed 
 |Billing Process|When the order is marked as done, the test report and billing information is **sent automatically to the client via e-mail**.|
 |Calculating price|Is handled by **Decision tables** in the background.|
 
-For the automated e-mail sendings, Integromat was used.
+The automated email sendings (for Confirmation, Cancellation, Billing) were implemetend with the auotmation platform tool "Integromat".
 
 A further benefit of the newly digitalized process is that the customer is kept informed through a link where he can follow the status of the order.
 After implementing the new process, only the following manual tasks remain:
