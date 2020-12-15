@@ -1,4 +1,4 @@
-Please be aware that this is a technical demo - therefore there is not authentication with different roles implemented.
+Please be aware that this is a technical demo - therefore there is no authentication with different roles implemented.
 The user interface is self-explanatory.
 Just start at the entry URL [http://localhost:8080/orders](http://localhost:8080/orders).
 
