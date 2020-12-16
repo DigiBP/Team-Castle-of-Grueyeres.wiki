@@ -36,7 +36,7 @@ After implementing the new process, only the following manual tasks remain:
 - Approve test report
 
 To simplify the processing of incomming samples, we are sending a QR Code to the client which can be attached to the sample.
-If the QR Code is scanned by the technician, the detail page of the respective order and the technician can easily capture the sample.
+If the QR Code is scanned by the technician, the detail page of the respective order will be shown and the technician can easily capture the sample.
 
 ## Description of the recommendation engine
 In order to reduce the workload of the physician, Digi Lab Pro comes with a recommendation engine.
