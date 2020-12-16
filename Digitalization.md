@@ -38,7 +38,7 @@ After implementing the new process, only the following manual tasks remain:
 To simplify the processing of incomming samples, we are sending a QR Code to the client which can be attached to the sample.
 If the QR Code is scanned by the technician, the detail page of the respective order will be shown and the technician can easily capture the sample.
 
-## Description of the recommendation engine
+## Description of the Recommendation Engine
 In order to reduce the workload of the physician, Digi Lab Pro comes with a recommendation engine.
 This engine provides potential recommendation for the customer, based on previous analyses and recommendations.
 Therefore, it also continuously learns as you conduct more analyses.
